@@ -4,7 +4,7 @@ Streamlit Frontend for ML Mental Health Prediction API
 Connects to a FastAPI backend running at http://127.0.0.1:2200/predict
 
 Run with:
-    .\run_app.ps1
+    .\run_app-DeepakPrajapati.ps1
 """
 
 import time
@@ -271,7 +271,7 @@ if submitted:
         st.markdown(
             '<div class="error-box">🚫 <b>Connection Error:</b> Could not reach the FastAPI backend at '
             f'<code>{PREDICT_ENDPOINT}</code>. Start both services from the project folder with '
-            'PowerShell command <code>.\run_app.ps1</code>.</div>',
+            'PowerShell command <code>.\run_app-DeepakPrajapati.ps1</code>.</div>',
             unsafe_allow_html=True,
         )
     elif response is not None and response.status_code == 200:
